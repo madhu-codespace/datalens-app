@@ -1,0 +1,11 @@
+# Virtual Environment Folders
+Lib/
+Scripts/
+etc/
+share/
+pyvenv.cfg
+
+# Python extras
+__pycache__/
+*.pyc
+.env
